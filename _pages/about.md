@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a second year PhD student at MaRS Lab, HKU, under the supervision of Prof. Fu Zhang. My research interests are: 3D/4D reconstruction and SLAM.
+I am a third year PhD student at MaRS Lab, HKU, under the supervision of Prof. Fu Zhang. My research interests are: 3D/4D reconstruction and SLAM.
 
 Experience
 =========
