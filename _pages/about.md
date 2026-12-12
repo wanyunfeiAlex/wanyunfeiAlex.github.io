@@ -41,4 +41,4 @@ Publication
   <br>
   <a href="https://jianhengliu.github.io/Projects/M2Mapping/">M2Mapping</a>
 
-{% include visitor-map.html %}
+{% include homepage-visit.html %}
