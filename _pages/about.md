@@ -40,3 +40,5 @@ Publication
   Jianheng Liu, Chunran Zheng, **Yunfei Wan**, Bowen Wang, Yixi Cai, Fu Zhang
   <br>
   <a href="https://jianhengliu.github.io/Projects/M2Mapping/">M2Mapping</a>
+
+{% include visitor-map.html %}
