@@ -151,6 +151,7 @@ social:
 
 
 # Analytics
+city_counter_url: "https://yunfei-visits-kq733c.syrupy-aspen-0912.chatgpt.site"
 feedpulse_site_id: "d880023b-c29d-41a1-a881-0ae9df0b038d" # Public widget ID for the homepage
 analytics:
   provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"

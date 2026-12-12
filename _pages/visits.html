@@ -12,11 +12,11 @@ unlisted: true
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
   <title>Homepage visits · Yunfei Wan</title>
-  <link rel="stylesheet" href="{{ '/assets/css/visitor-map.css' | relative_url }}?v=2">
-  <script defer src="{{ '/assets/js/visitor-map.js' | relative_url }}?v=2"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/visitor-map.css' | relative_url }}?v=3">
+  <script defer src="{{ '/assets/js/visitor-map.js' | relative_url }}?v=3"></script>
 </head>
 <body>
-  <main id="visitor-map" data-site="{{ site.feedpulse_site_id }}">
+  <main id="visitor-map" data-site="{{ site.feedpulse_site_id }}" data-service="{{ site.city_counter_url }}">
     <header>
       <span>Yunfei Wan</span>
       <span>wanyunfeialex.github.io</span>
@@ -24,21 +24,37 @@ unlisted: true
     <h1>Homepage visits</h1>
     <dl>
       <div><dt>All time</dt><dd id="all-time">—</dd></div>
-      <div><dt>Today</dt><dd id="today">—</dd></div>
+      <div><dt>Today <small id="zone"></small></dt><dd id="today">—</dd></div>
+      <div><dt>Cities</dt><dd id="cities">—</dd></div>
     </dl>
     <p id="status" role="status">Loading visits…</p>
     <noscript>Enable JavaScript to view the totals and map.</noscript>
+    <div class="controls" hidden>
+      <div role="group" aria-label="Group visits by">
+        <button id="by-country" type="button" aria-pressed="true">Countries &amp; regions</button>
+        <button id="by-city" type="button" aria-pressed="false">Cities</button>
+      </div>
+      <button id="reset" type="button" hidden>World view</button>
+    </div>
     <div class="visitor-canvas" hidden>
-      <svg viewBox="0 0 900 440" role="group" aria-label="Visits by country and region">
+      <svg viewBox="0 0 900 440" role="group" aria-label="Visit locations">
         <path aria-hidden="true"></path>
+        <g></g>
       </svg>
       <span class="visitor-label" hidden></span>
     </div>
+    <p id="coverage" aria-live="polite"></p>
     <section hidden>
       <h2>Visits by country and region</h2>
       <ol></ol>
     </section>
-    <footer>Visits may include repeat visitors. Data from <a href="https://feed-pulse.com/">FeedPulse</a>.</footer>
+    <footer>
+      Visits can include repeat visitors. Locations are estimated from network addresses.
+      <span id="source"></span>
+      <a href="https://db-ip.com/">IP Geolocation by DB-IP</a>
+      (Dec 2026, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
+      Mainland cities grouped using <a href="https://datav.aliyun.com/portal/school/atlas/area_selector">DataV</a> boundaries.
+    </footer>
   </main>
 </body>
 </html>
