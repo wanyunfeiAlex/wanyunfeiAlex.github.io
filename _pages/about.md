@@ -29,7 +29,7 @@ Publication
   Jianheng Liu, **Yunfei Wan**, Fangming Cheng, Xiangyu Hong, Zuhao Zou, Haotian Li, Longji Yin, Chunran Zheng, Jiarong Lin, and Fu Zhang
   <br>
   2026, [arXiv](https://arxiv.org/abs/2610.25665),
-  <a href="https://github.com/hku-mars/SpaRV" style="white-space:nowrap">Code<span id="sparv-stars" role="img" hidden style="color:var(--global-text-color);font-size:0.92em;font-weight:600">&nbsp;<i class="fab fa-github" aria-hidden="true"></i> <span style="color:#e3a008">★</span></span></a>,
+  <a href="https://github.com/hku-mars/SpaRV" style="white-space:nowrap">Code<span id="sparv-stars" role="img" title="68 GitHub stars as of 2026-12-14" style="color:var(--global-text-color);font-size:0.92em;font-weight:600">&nbsp;<i class="fab fa-github" aria-hidden="true"></i> <span style="color:#e3a008">★</span> <span class="count">68</span></span></a>,
   [Project Page](https://jianhengliu.github.io/Projects/SpaRV/)
 
 - **[IROS 2025] Mesh-Learner: Texturing Mesh with Spherical Harmonics**
@@ -56,12 +56,10 @@ Publication
       .then(response => response.ok ? response.json() : null)
       .then(repo => {
         if (!repo || !Number.isInteger(repo.stargazers_count)) return;
-        stars.append(' ' + repo.stargazers_count);
+        stars.querySelector('.count').textContent = repo.stargazers_count;
         stars.title = repo.stargazers_count + ' GitHub stars';
-        stars.setAttribute('aria-label', stars.title);
-        stars.hidden = false;
       })
-      .catch(() => {});
+      .catch(() => { /* Keep the dated snapshot when GitHub is unavailable. */ });
   })();
 </script>
 
