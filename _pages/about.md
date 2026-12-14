@@ -24,6 +24,14 @@ Experience
 
 Publication
 ======
+- **SpaRV: Sparse Radiance Voxels for Scalable Geometrically Consistent LiDAR-Visual Mapping and Rendering**
+  <br>
+  Jianheng Liu, **Yunfei Wan**, Fangming Cheng, Xiangyu Hong, Zuhao Zou, Haotian Li, Longji Yin, Chunran Zheng, Jiarong Lin, and Fu Zhang
+  <br>
+  2026, [arXiv](https://arxiv.org/abs/2610.25665),
+  <a href="https://github.com/hku-mars/SpaRV" style="white-space:nowrap">Code<span id="sparv-stars" role="img" hidden style="color:var(--global-text-color);font-size:0.92em;font-weight:600">&nbsp;<i class="fab fa-github" aria-hidden="true"></i> <span style="color:#e3a008">★</span></span></a>,
+  [Project Page](https://jianhengliu.github.io/Projects/SpaRV/)
+
 - **[IROS 2025] Mesh-Learner: Texturing Mesh with Spherical Harmonics**
   <br>
   **Yunfei Wan**, Jianheng Liu, Chunran Zheng, Jiarong Lin and Fu Zhang
@@ -40,5 +48,21 @@ Publication
   Jianheng Liu, Chunran Zheng, **Yunfei Wan**, Bowen Wang, Yixi Cai, Fu Zhang
   <br>
   <a href="https://jianhengliu.github.io/Projects/M2Mapping/">M2Mapping</a>
+
+<script>
+  (() => {
+    const stars = document.getElementById('sparv-stars');
+    fetch('https://api.github.com/repos/hku-mars/SpaRV', { credentials: 'omit', referrerPolicy: 'no-referrer' })
+      .then(response => response.ok ? response.json() : null)
+      .then(repo => {
+        if (!repo || !Number.isInteger(repo.stargazers_count)) return;
+        stars.append(' ' + repo.stargazers_count);
+        stars.title = repo.stargazers_count + ' GitHub stars';
+        stars.setAttribute('aria-label', stars.title);
+        stars.hidden = false;
+      })
+      .catch(() => {});
+  })();
+</script>
 
 {% include homepage-visit.html %}
