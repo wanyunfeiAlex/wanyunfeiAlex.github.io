@@ -29,15 +29,16 @@ Publication
   Jianheng Liu, **Yunfei Wan**, Fangming Cheng, Xiangyu Hong, Zuhao Zou, Haotian Li, Longji Yin, Chunran Zheng, Jiarong Lin, and Fu Zhang
   <br>
   2026, [arXiv](https://arxiv.org/abs/2610.25665),
-  <a href="https://github.com/hku-mars/SpaRV" style="white-space:nowrap">Code<span id="sparv-stars" role="img" title="68 GitHub stars as of 2026-12-14" style="color:var(--global-text-color);font-size:0.92em;font-weight:600">&nbsp;<i class="fab fa-github" aria-hidden="true"></i> <span style="color:#e3a008">★</span> <span class="count">68</span></span></a>,
+  {% include publication-code.html repo="hku-mars/SpaRV" stars="68" as_of="2026-12-14" %},
   [Project Page](https://jianhengliu.github.io/Projects/SpaRV/)
 
 - **[IROS 2025] Mesh-Learner: Texturing Mesh with Spherical Harmonics**
   <br>
   **Yunfei Wan**, Jianheng Liu, Chunran Zheng, Jiarong Lin and Fu Zhang
   <br>
-  <a href="https://github.com/hku-mars/Mesh-Learner">Mesh-Learner</a>
-  
+  [arXiv](https://arxiv.org/abs/2504.19938),
+  {% include publication-code.html repo="hku-mars/Mesh-Learner" stars="35" as_of="2026-12-14" %}
+
 - **[IROS 2025] GS-SDF: LiDAR-Augmented Gaussian Splatting and Neural SDF for Geometrically Consistent Rendering and Reconstruction**
   <br>
   Jianheng Liu, **Yunfei Wan**, Bowen Wang, Chunran Zheng, Jiarong Lin, and Fu Zhang
@@ -50,9 +51,9 @@ Publication
   <a href="https://jianhengliu.github.io/Projects/M2Mapping/">M2Mapping</a>
 
 <script>
-  (() => {
-    const stars = document.getElementById('sparv-stars');
-    fetch('https://api.github.com/repos/hku-mars/SpaRV', { credentials: 'omit', referrerPolicy: 'no-referrer' })
+  document.querySelectorAll('.publication-code').forEach(link => {
+    const stars = link.querySelector('.github-stars');
+    fetch('https://api.github.com/repos' + link.pathname, { credentials: 'omit', referrerPolicy: 'no-referrer' })
       .then(response => response.ok ? response.json() : null)
       .then(repo => {
         if (!repo || !Number.isInteger(repo.stargazers_count)) return;
@@ -60,7 +61,7 @@ Publication
         stars.title = repo.stargazers_count + ' GitHub stars';
       })
       .catch(() => { /* Keep the dated snapshot when GitHub is unavailable. */ });
-  })();
+  });
 </script>
 
 {% include homepage-visit.html %}
