@@ -24,6 +24,13 @@ Experience
 
 Publication
 ======
+- **[RA-L 2026] Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments**
+  <br>
+  **Yunfei Wan**, Jianheng Liu, Chunran Zheng, Jiarong Lin, and Fu Zhang
+  <br>
+  [arXiv](https://arxiv.org/abs/2612.20116),
+  {% include publication-code.html repo="hku-mars/Cone-LIO" label="GitHub" stars="23" as_of="2026-12-15" %}
+
 - **SpaRV: Sparse Radiance Voxels for Scalable Geometrically Consistent LiDAR-Visual Mapping and Rendering**
   <br>
   Jianheng Liu, **Yunfei Wan**, Fangming Cheng, Xiangyu Hong, Zuhao Zou, Haotian Li, Longji Yin, Chunran Zheng, Jiarong Lin, and Fu Zhang
