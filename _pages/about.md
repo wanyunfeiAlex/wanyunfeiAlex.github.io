@@ -24,10 +24,11 @@ Experience
 
 Publication
 ======
-- **[RA-L 2026] Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments**
+- **[RA-L 2026 · Early Access] Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments**
   <br>
   **Yunfei Wan**, Jianheng Liu, Chunran Zheng, Jiarong Lin, and Fu Zhang
   <br>
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11844214),
   [arXiv](https://arxiv.org/abs/2612.20116),
   {% include publication-code.html repo="hku-mars/Cone-LIO" label="GitHub" stars="23" as_of="2026-12-15" %}
 
